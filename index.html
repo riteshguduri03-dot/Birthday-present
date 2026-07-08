@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Ksheeraja! ❤️</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap');
+   
+    body {
+      margin: 0; 
+      padding: 0; 
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(135deg, #ffe4e8, #f8d7e3);
+      color: #333; 
+      text-align: center; 
+      overflow-x: hidden;
+      scroll-behavior: smooth; /* Smooth scrolling for the whole page */
+    }
+    
+    section { 
+      padding: 80px 20px; 
+      min-height: 100vh; 
+      display: flex; 
+      flex-direction: column; 
+      justify-content: center; 
+      align-items: center; 
+    }
+   
+    h1 { 
+      font-family: 'Dancing Script', cursive; 
+      font-size: 5.2rem; 
+      color: #e91e63; 
+      margin: 0; 
+      text-shadow: 0 4px 20px rgba(233, 30, 99, 0.3);
+    }
+    
+    h2 { 
+      font-size: 2.8rem; 
+      color: #c2185b; 
+      margin-bottom: 40px;
+    }
+   
+    .intro {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('IMG_20260707_224254.jpg') center/cover no-repeat fixed;
+      color: white; 
+      text-shadow: 0 4px 15px rgba(0,0,0,0.7); 
+      height: 100vh;
+      position: relative;
+    }
+   
+    .gallery {
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+      gap: 25px; 
+      max-width: 1200px;
+      padding: 0 20px;
+    }
+    
+    img {
+      width: 100%; 
+      height: auto;
+      border-radius: 20px; 
+      box-shadow: 0 15px 30px rgba(233, 30, 99, 0.25);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      object-fit: cover;
+    }
+    
+    img:hover { 
+      transform: scale(1.05); 
+      box-shadow: 0 20px 40px rgba(233, 30, 99, 0.4);
+    }
+   
+    .timeline {
+      position: relative; 
+      max-width: 800px; 
+      margin: 40px auto;
+    }
+    
+    .timeline::before {
+      content: ''; 
+      position: absolute; 
+      width: 6px; 
+      background: linear-gradient(#e91e63, #ff4081); 
+      top: 0; 
+      bottom: 0; 
+      left: 50%; 
+      transform: translateX(-50%);
+      border-radius: 3px;
+    }
+    
+    .memory {
+      margin: 50px 0; 
+      padding: 25px; 
+      background: white; 
+      border-radius: 20px; 
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      position: relative; 
+      max-width: 600px;
+      text-align: left;
+    }
+    
+    .memory.left { margin-left: auto; margin-right: 20px; }
+    .memory.right { margin-right: auto; margin-left: 20px; }
+    
+    .memory::before {
+      content: '❤️'; 
+      position: absolute; 
+      top: -15px; 
+      left: 50%; 
+      transform: translateX(-50%); 
+      font-size: 2.2rem;
+    }
+   
+    .message { 
+      max-width: 720px; 
+      font-size: 1.45rem; 
+      line-height: 1.9; 
+      background: rgba(255,255,255,0.95); 
+      padding: 45px; 
+      border-radius: 25px; 
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+      text-align: left;
+    }
+   
+    button {
+      margin-top: 30px; 
+      padding: 16px 45px; 
+      font-size: 1.25rem; 
+      background: linear-gradient(#e91e63, #c2185b); 
+      color: white;
+      border: none; 
+      border-radius: 50px; 
+      cursor: pointer; 
+      box-shadow: 0 8px 20px rgba(233,30,99,0.4);
+      transition: all 0.3s ease;
+    }
+    
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(233,30,99,0.5);
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 2rem;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.6;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+      100% { transform: translateY(0); }
+    }
+
+    /* Additional smooth scroll for better experience */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <!-- Intro Section -->
+  <section class="intro" id="intro">
+    <h1>Happy Birthday, Ksheeraja! 🎂✨</h1>
+    <p style="font-size: 2.2rem; margin: 25px 0;">My sweetest Cutie Pie ❤️</p>
+    <button onclick="document.getElementById('story').scrollIntoView({behavior: 'smooth'})">Start Our Love Story</button>
+    
+    <div class="heart" style="left: 15%; top: 20%; animation-delay: 0s;">💕</div>
+    <div class="heart" style="left: 75%; top: 35%; animation-delay: 1.5s;">💖</div>
+    <div class="heart" style="left: 30%; top: 60%; animation-delay: 3s;">❤️</div>
+  </section>
+
+  <!-- Our Story Timeline -->
+  <section id="story" style="background: #fff0f5;">
+    <h2>Our Beautiful Journey</h2>
+    <div class="timeline">
+      <div class="memory left">
+        <strong>First Meeting</strong><br>
+        19 August 2025 — The day my life became brighter ✨
+      </div>
+      <div class="memory right">
+        <strong>Proposal Day</strong><br>
+        28 March 2026 — The best decision I ever made ❤️
+      </div>
+      <div class="memory left">
+        <strong>Our First Kiss</strong><br>
+        04 May 2026 — The moment the world stopped turning 💋
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section id="gallery" style="background: #fff;">
+    <h2>Our Precious Moments 📸</h2>
+    <div class="gallery">
+      <img src="IMG_20260707_224254.jpg" alt="Beautiful couple selfie outdoors">
+      <img src="IMG_20260621_142456.jpg" alt="Couple selfie in the bus">
+     </div>
+  </section>
+
+  <!-- Love Letter -->
+  <section id="letter" style="background: #ffe4e8;">
+    <h2>My Birthday Wish for You</h2>
+    <div class="message">
+      <p>My love,</p>
+      <p>Happy birthday to the most amazing girl in my life. You are the light in my days and the warmth in my heart. I feel so lucky to have you, and I want to make this birthday as special as you are to me.</p>
+      <p>I love you deeply, and on your special day, I want to ask you to be mine forever. You mean the world to me, and I hope this birthday becomes the beginning of even more beautiful memories together.</p>
+      <p>Happy birthday, jaan. I love you always.</p>
+      <p style="text-align: right; margin-top: 30px;">Forever yours,<br>Ritesh ❤️</p>
+    </div>
+  </section>
+
+  <script>
+    function launchConfetti() {
+      const colors = ['#e91e63', '#ff4081', '#f06292', '#ff69b4', '#ffb6c1'];
+      for (let i = 0; i < 150; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('div');
+          heart.textContent = ['💖', '❤️', '💕', '💗'][Math.floor(Math.random() * 4)];
+          heart.style.position = 'fixed';
+          heart.style.left = Math.random() * 100 + 'vw';
+          heart.style.top = '-50px';
+          heart.style.fontSize = (Math.random() * 2 + 1.5) + 'rem';
+          heart.style.zIndex = '9999';
+          heart.style.opacity = '0.9';
+          heart.style.transition = 'transform 4s linear, opacity 4s';
+          document.body.appendChild(heart);
+
+          setTimeout(() => {
+            heart.style.transform = `translateY(${window.innerHeight + 100}px) rotate(${Math.random() * 360}deg)`;
+            heart.style.opacity = '0';
+          }, 100);
+
+          setTimeout(() => heart.remove(), 5000);
+        }, i * 18);
+      }
+    }
+
+    window.onload = () => {
+      launchConfetti();
+      setInterval(() => {
+        if (Math.random() > 0.4) launchConfetti();
+      }, 25000);
+    };
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key.toLowerCase() === 'l') launchConfetti();
+    });
+  </script>
+</body>
+</html>
